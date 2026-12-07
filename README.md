@@ -1,5 +1,7 @@
 # Cross-Dataset Generalization
 
+![tests](https://github.com/EsraaAsker/cross-dataset-generalization/actions/workflows/tests.yml/badge.svg)
+
 Do wearable exercise-quality models trained on one dataset survive on another? This repository holds the experiments, the manifests and the derived metrics for that question across three datasets.
 
 ## Datasets
